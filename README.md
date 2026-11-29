@@ -8,7 +8,7 @@
 
 > **Safety boundary:** This is an independent assurance prototype. It does not connect to Adobe Experience Platform (AEP) or Adobe Journey Optimizer (AJO), is not Adobe-certified, and cannot publish, pause, send or activate campaigns. Results are advisory and require human review.
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="ajo-journey-time-machine bespoke project visual">
+<img src="assets/linkedin/06-ajo-journey-time-machine.svg" width="720" alt="ajo-journey-time-machine bespoke project visual — OPSFORGE LinkedIn showcase">
 
 ## Live product
 
