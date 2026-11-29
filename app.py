@@ -12,6 +12,9 @@ ROOT = Path(__file__).parent
 AUDIT = ROOT / "audit.jsonl"
 st.set_page_config(page_title="Journey Time Machine | OPSFORGE", page_icon="🧭", layout="wide", initial_sidebar_state="collapsed")
 
+# OPSFORGE_CHAPTER_ART: chapter visual shared with GitHub README and LinkedIn asset
+st.image("https://raw.githubusercontent.com/sghatge/ajo-journey-time-machine/main/assets/linkedin/06-ajo-journey-time-machine.svg", use_container_width=True, caption="OPSFORGE chapter visual · independent portfolio prototype")
+
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
